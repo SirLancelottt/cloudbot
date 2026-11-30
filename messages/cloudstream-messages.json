@@ -8,27 +8,34 @@
   },
   {
     "sira": 2,
-    "metin": "🥇 <b>1. Adım — CloudStream Kurulumu</b>\n\nAPK dosyasını indirip kurun.\n⚠️ Kurulum sırasında <b>Bilinmeyen Kaynaklara İzin Ver</b> seçeneğini aktif edin.\n\nUygulama kurulum bittiğinde uygulamayı açarak ön ayarları yapmayı unutmayınız.\nÖn ayarları tamamladıktan sonra uygulamadan çıkış yapabilirsiniz.",
+    "metin": "🥇 <b>1. Adım — CloudStream (Kırmızı Sürüm) Kurulumu</b>\n\nAPK dosyasını indirip kurun.\n30-11-26 Tarihli Güncel Sürümdür.\n⚠️ Kurulum sırasında <b>Bilinmeyen Kaynaklara İzin Ver</b> seçeneğini aktif edin.\n\nUygulama kurulum bittiğinde uygulamayı açarak ön ayarları yapmayı unutmayınız.\nÖn ayarları tamamladıktan sonra uygulamadan çıkış yapabilirsiniz.",
     "resim": null,
     "video": null,
-    "apk": "BQACAgQAAyEFAAMBBR0RbAACC7xqtwHQhhwl0m-shTsUZtC52gy1bwAC5yAAAl7buFHNZGQKHz53TD0E"
-  },
+    "apk": "BQACAgQAAyEFAAMBBR0RbAACNM9rDZoRoDtCqbKyRr7tzFtTMzZjLwACISQAAiYkcFBTqHrnk4soQD0E"
+  },  
   {
     "sira": 3,
-    "metin": "🥈 <b>2. Adım — ByeByeDpi Kurulumu</b>\n\n<b>ByeByeDpi</b> internet kısıtlamalarını aşmanıza yardımcı olur.\n\nAPK'yı kurun, uygulamayı açın ve <b>Başlat</b> butonuna basın.\n\n<b>ByeByeDpi</b> uygulaması ISS Kaynaklı engelleri aşmanıza yardımcı olacaktır.\nUygulamanın ve Depoların daha sağlıklı çalışması için <b>ByeByeDpi</b> uygulamasının açık olmasına dikkat ediniz.",
+    "metin": "🥇 <b>1. Adım — CloudStream (Mavi Sürüm) Kurulumu</b>\n\nAPK dosyasını indirip kurun.\n30-11-26 Tarihli Güncel Sürümdür.\n⚠️ Kurulum sırasında <b>Bilinmeyen Kaynaklara İzin Ver</b> seçeneğini aktif edin.\n\nUygulama kurulum bittiğinde uygulamayı açarak ön ayarları yapmayı unutmayınız.\nÖn ayarları tamamladıktan sonra uygulamadan çıkış yapabilirsiniz.",
     "resim": null,
     "video": null,
-    "apk": "BQACAgQAAyEFAAMBBR0RbAACDBlqt9sy6tqZ1QG_-Ed45I2wtP7EsQACSB4AAl7bwFHIelZij41NNj0E"
+    "apk": "BQACAgQAAyEFAAMBBR0RbAACNNBrDZpEx0TPbBKO4EjjEpj4NRHWVwACIiQAAiYkcFA2ku1WlgqgtT0E"
   },
   {
     "sira": 4,
-    "metin": "🥉 <b>3. Adım — RepoManager Kurulumu</b>\n\n<b>RepoManager</b>, CloudStream'e kolayca depo eklemenizi sağlar.\n\nAPK'yı indirip kurun.\n\nUygulama çalıştırıldığında anlık <b>Güncel Depo Listesi</b> mantığı ile çalışmaktadır.\nUygulama ilk kullanımda <b>Cloudstream ile birlikte aç</b> ve <b>Her zaman</b> olarak seçilmelidir.",
+    "metin": "🥈 <b>2. Adım — ByeByeDpi Kurulumu</b>\n\n<b>ByeByeDpi</b> internet kısıtlamalarını aşmanıza yardımcı olur.\n30-11-26 Tarihli Güncel Sürümdür.\n\nAPK'yı kurun, uygulamayı açın ve <b>Başlat</b> butonuna basın.\n\n<b>ByeByeDpi</b> uygulaması ISS Kaynaklı engelleri aşmanıza yardımcı olacaktır.\nUygulamanın ve Depoların daha sağlıklı çalışması için <b>ByeByeDpi</b> uygulamasının açık olmasına dikkat ediniz.",
     "resim": null,
     "video": null,
-    "apk": "BQACAgQAAyEFAAMBBR0RbAACDBpqt9uuxlm5-VzciGx8vY6gpq6vvgACTB4AAl7bwFHGw4z1ty-7tj0E"
+    "apk": "BQACAgQAAyEFAAMBBR0RbAACNNFrDZpfVA8z-hQuAzD8tIV8RZLBCAACIyQAAiYkcFB0S4X9iDTUID0E"
   },
   {
     "sira": 5,
+    "metin": "🥉 <b>3. Adım — RepoManager Kurulumu</b>\n\n<b>RepoManager</b>, CloudStream'e kolayca depo eklemenizi sağlar.\n30-11-26 Tarihli Güncel Sürümdür.\n\nAPK'yı indirip kurun.\n\nUygulama çalıştırıldığında anlık <b>Güncel Depo Listesi</b> mantığı ile çalışmaktadır.\nUygulama ilk kullanımda <b>Cloudstream ile birlikte aç</b> ve <b>Her zaman</b> olarak seçilmelidir.",
+    "resim": null,
+    "video": null,
+    "apk": "BQACAgQAAyEFAAMBBR0RbAACNNJrDZp8g4c9_ciUWhvO4ar92MNSdAACJCQAAiYkcFBjfk2yfo6KfD0E"
+  },
+  {
+    "sira": 6,
     "metin": "✅ <b>Kurulum Tamamlandı!</b>\n\nSon adım olarak depo eklemeniz gerekiyor.\nAşağıdaki videoyu izleyerek depoyu ekleyin.\n\nDepo içlerindeki eklentiler bazı zamanlarda çalışmayabilir.\nBu <b>Cloudstream</b> kaynaklı değil, kaynak site veya bağlantı kaynaklıdır.\nBu aşamada kullanıcının yüklemiş olduğu <b>DEPO ve EKLENTİLER</b> kendi seçimidir.\n\nBu paylaşım <b>Bilgilendirme Amaçlı</b> yapılmıştır.\nUygulamanın yüklenmesi <b>Tamamen ve Tamamen Kullanıcının</b> tercihidir.\nUygulama Kurulumu - Kullanımı veya Uygulama Kanallı olarak oluşacak sorunlardan <b>GRUBUMUZ veya YÖNETİCİLERİMİZ SORUMLU DEĞİLDİR</b>. ",
     "resim": null,
     "video": "https://raw.githubusercontent.com/SirLancelottt/cloudbot/main/pics/document_5879485326832967678.mp4",
