@@ -37,7 +37,8 @@
       "!nettv": "https://raw.githubusercontent.com/SirLancelottt/cloudbot/main/messages/nettv-messages.json",
       "!play": "https://raw.githubusercontent.com/SirLancelottt/cloudbot/main/messages/play-messages.json",
       "!lyrr": "https://raw.githubusercontent.com/SirLancelottt/cloudbot/main/messages/lyrr-messages.json",
-      "!puu": "https://raw.githubusercontent.com/SirLancelottt/cloudbot/main/messages/puutv-messages.json"
+      "!puu": "https://raw.githubusercontent.com/SirLancelottt/cloudbot/main/messages/puutv-messages.json",
+      "!samuel": "https://raw.githubusercontent.com/SirLancelottt/cloudbot/main/messages/samuel-messages.json"
     }
   }
 }
